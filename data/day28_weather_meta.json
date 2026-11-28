@@ -1,0 +1,36 @@
+{
+ "source": "Open-Meteo Historical Weather API (ERA5 reanalysis, no key required)",
+ "start": "2025-11-16",
+ "end": "2026-11-16",
+ "chunk_days": 92,
+ "n_chunks": 4,
+ "night_hours": "20:00-04:01 Asia/Bangkok (9 ชั่วโมง)",
+ "night_hours_list": [
+  20,
+  21,
+  22,
+  23,
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "variables": [
+  "cloud_cover",
+  "relative_humidity_2m",
+  "temperature_2m",
+  "wind_speed_10m",
+  "precipitation"
+ ],
+ "sites": 83,
+ "nights": 366,
+ "rows": 30288,
+ "mean_nights_per_site": 364.92,
+ "failed_chunks": [
+  "16:2026-08-19..2026-11-16:fetch fail 2026-08-19..2026-11-16: Expecting value: line 1 c"
+ ],
+ "n_failed_chunks": 1,
+ "fetched_utc": "2026-11-28 13:20:00 UTC",
+ "secs": 1136.7
+}

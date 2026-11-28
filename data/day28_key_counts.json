@@ -1,0 +1,36 @@
+{
+ "way": {
+  "name": 241478,
+  "name:th": 131907,
+  "name:en": 150991,
+  "alt_name": 8242,
+  "note": 9512,
+  "place": 3345,
+  "tourism": 6675,
+  "amenity": 50468,
+  "landuse": 108729,
+  "official_name": 345,
+  "short_name": 424,
+  "description": 2318,
+  "historic": 2792,
+  "leisure": 20117,
+  "comment": 14
+ },
+ "node": {
+  "name": 131569,
+  "name:th": 31100,
+  "name:en": 77894,
+  "official_name": 4030,
+  "place": 32504,
+  "amenity": 105269,
+  "note": 2698,
+  "alt_name": 7423,
+  "tourism": 22995,
+  "description": 2904,
+  "historic": 3074,
+  "leisure": 3029,
+  "short_name": 1401,
+  "comment": 38,
+  "landuse": 235
+ }
+}
