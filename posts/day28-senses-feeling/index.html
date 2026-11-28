@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="th" xml:lang="th"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="โจทย์ ‘The most abstract of the senses series. How would you map a feeling?’ ผมสแกน OSM Thailand ทั้งประเทศ (way 5,303,991 + node 44,124,360) หา 31 คำความรู้สึกในแท็ก 14 คีย์ แล้วเทียบกับ 7 คำกลาง ๆ (control) ผ่านไปป์ไลน์เดียวกัน ผล: match ดิบ 11,529 → 6,435 หลังกฎรูปแบบกันกับดัก substring → ~3,374 หลังแก้ด้วยอัตราของผิดที่วัดจากการสุ่มตรวจ 160 ชื่อ (47/160 = 0.294, 95% CI 0.227–0.368) · ต่อ 1,000 วัตถุที่มีชื่อ: feeling 9.0441 เทียบ control 93.5485 = 1 : 10.34 · 12 คำไม่ปรากฏเลย (โรแมนติก, ผจญภัย, น่ากลัว, วังเวง, เวิ้งว้าง, โดดเดี่ยว, เศร้า, หวาดเสียว, อ้างว้าง, เยือกเย็น …) · แยกประเภท: ชื่อถนน/ซอย 1,524.0 · ชื่อสถานที่/ร้านค้า 1,816.9 · คำบรรยาย (description/comment/note) 33.0 · โครงสร้างข้อมูล: name 373,047 วัตถุ แต่ description 5,222, note 12,210 และ comment ทั้งประเทศ 52 วัตถุ · ระยะจากจุดดูฟ้ามืด 83 แห่งไปวัตถุ feeling ใกล้สุด มัธยฐาน 7.746 กม. เทียบ control 2.342 กม. (59/83 จุดไกลเกิน 5 กม. vs 23/83; sign-flip permutation p = 0.0642) และ rho(ระยะ, SQM) = 0.2615 (p 0.0169) · panel เสริมจาก ERA5 (30,288 คืน-จุด): สัดส่วนคืนอึมครึมมัธยฐาน 0.3907 · sensitivity เมื่อขยับเกณฑ์ Spearman มัธยฐาน 0.9834 แย่สุด 0.9470 · permutation จุดเมฆมากสุดยังเป็นที่เดิม p = 0.0002 แต่ rho(อึมครึม, SQM) = 0.073 (p 0.509) — ลำดับที่ robust ไม่ได้แปลว่าอธิบายสิ่งที่ทะเบียนบันทึก">
+
+<title>Day 28 · Senses: Feeling — แผนที่ไทยบันทึกความรู้สึกไว้เป็น ชื่อ ไม่ใช่เป็น คำพูด: จาก 11,529 match เหลือ ~3,374 รายการที่เป็นการใช้คำบรรยายบรรยากาศจริง และช่องที่คนเขียนบรรยายจริงมีทั้งประเทศแค่ 68 วัตถุ – Geo Notes</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-351285e4f36a746a233153dc098ffc69.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Geo Notes</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">หน้าแรก</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">เกี่ยวกับผู้เขียน</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#สแกนทงประเทศ-แลวเทยบกบคำ-control" id="toc-สแกนทงประเทศ-แลวเทยบกบคำ-control" class="nav-link active" data-scroll-target="#สแกนทงประเทศ-แลวเทยบกบคำ-control">๐. สแกนทั้งประเทศ แล้วเทียบกับคำ control</a></li>
+  <li><a href="#จาก-11529-6435-กบดกของภาษาทไมมชองคำ" id="toc-จาก-11529-6435-กบดกของภาษาทไมมชองคำ" class="nav-link" data-scroll-target="#จาก-11529-6435-กบดกของภาษาทไมมชองคำ">๑. จาก 11,529 → 6,435: กับดักของภาษาที่ไม่มีช่องคำ</a></li>
+  <li><a href="#สมตรวจ-160-ชอ-แลววด-อตราของผด-เปนตวเลข" id="toc-สมตรวจ-160-ชอ-แลววด-อตราของผด-เปนตวเลข" class="nav-link" data-scroll-target="#สมตรวจ-160-ชอ-แลววด-อตราของผด-เปนตวเลข">๒. สุ่มตรวจ 160 ชื่อ แล้ววัด “อัตราของผิด” เป็นตัวเลข</a></li>
+  <li><a href="#คำรสกอยใน-ชอ-เกอบทงหมด" id="toc-คำรสกอยใน-ชอ-เกอบทงหมด" class="nav-link" data-scroll-target="#คำรสกอยใน-ชอ-เกอบทงหมด">๓. คำรู้สึกอยู่ใน <em>ชื่อ</em> เกือบทั้งหมด</a></li>
+  <li><a href="#ความรสกอยไกลจากทดดาวแคไหน" id="toc-ความรสกอยไกลจากทดดาวแคไหน" class="nav-link" data-scroll-target="#ความรสกอยไกลจากทดดาวแคไหน">๔. ความรู้สึกอยู่ไกลจากที่ดูดาวแค่ไหน</a></li>
+  <li><a href="#panel-เสรม-ถาจะแปลความรสกจากขอมลกายภาพ-ตองทำอยางไรถงจะซอสตย" id="toc-panel-เสรม-ถาจะแปลความรสกจากขอมลกายภาพ-ตองทำอยางไรถงจะซอสตย" class="nav-link" data-scroll-target="#panel-เสรม-ถาจะแปลความรสกจากขอมลกายภาพ-ตองทำอยางไรถงจะซอสตย">๕. panel เสริม: ถ้าจะแปลความรู้สึกจากข้อมูลกายภาพ ต้องทำอย่างไรถึงจะซื่อสัตย์</a></li>
+  <li><a href="#สรปคำตอบของโจทย" id="toc-สรปคำตอบของโจทย" class="nav-link" data-scroll-target="#สรปคำตอบของโจทย">๖. สรุปคำตอบของโจทย์</a></li>
+  <li><a href="#วาดวยคำศพท" id="toc-วาดวยคำศพท" class="nav-link" data-scroll-target="#วาดวยคำศพท">ว่าด้วยคำศัพท์</a></li>
+  <li><a href="#ขอจำกด" id="toc-ขอจำกด" class="nav-link" data-scroll-target="#ขอจำกด">ข้อจำกัด</a></li>
+  <li><a href="#ไฟลประกอบ" id="toc-ไฟลประกอบ" class="nav-link" data-scroll-target="#ไฟลประกอบ">ไฟล์ประกอบ</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Day 28 · Senses: Feeling — แผนที่ไทยบันทึกความรู้สึกไว้เป็น <em>ชื่อ</em> ไม่ใช่เป็น <em>คำพูด</em>: จาก 11,529 match เหลือ ~3,374 รายการที่เป็นการใช้คำบรรยายบรรยากาศจริง และช่องที่คนเขียนบรรยายจริงมีทั้งประเทศแค่ 68 วัตถุ</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">30DayMapChallenge</div>
+    <div class="quarto-category">openstreetmap</div>
+    <div class="quarto-category">thai-language</div>
+    <div class="quarto-category">text-analysis</div>
+    <div class="quarto-category">climate</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    โจทย์ ‘The most abstract of the senses series. How would you map a feeling?’ ผมสแกน OSM Thailand ทั้งประเทศ (way 5,303,991 + node 44,124,360) หา 31 คำความรู้สึกในแท็ก 14 คีย์ แล้วเทียบกับ 7 คำกลาง ๆ (control) ผ่านไปป์ไลน์เดียวกัน ผล: match ดิบ 11,529 → 6,435 หลังกฎรูปแบบกันกับดัก substring → ~3,374 หลังแก้ด้วยอัตราของผิดที่วัดจากการสุ่มตรวจ 160 ชื่อ (47/160 = 0.294, 95% CI 0.227–0.368) · ต่อ 1,000 วัตถุที่มีชื่อ: feeling 9.0441 เทียบ control 93.5485 = 1 : 10.34 · 12 คำไม่ปรากฏเลย (โรแมนติก, ผจญภัย, น่ากลัว, วังเวง, เวิ้งว้าง, โดดเดี่ยว, เศร้า, หวาดเสียว, อ้างว้าง, เยือกเย็น …) · แยกประเภท: ชื่อถนน/ซอย 1,524.0 · ชื่อสถานที่/ร้านค้า 1,816.9 · คำบรรยาย (description/comment/note) 33.0 · โครงสร้างข้อมูล: name 373,047 วัตถุ แต่ description 5,222, note 12,210 และ comment ทั้งประเทศ 52 วัตถุ · ระยะจากจุดดูฟ้ามืด 83 แห่งไปวัตถุ feeling ใกล้สุด มัธยฐาน 7.746 กม. เทียบ control 2.342 กม. (59/83 จุดไกลเกิน 5 กม. vs 23/83; sign-flip permutation p = 0.0642) และ rho(ระยะ, SQM) = 0.2615 (p 0.0169) · panel เสริมจาก ERA5 (30,288 คืน-จุด): สัดส่วนคืนอึมครึมมัธยฐาน 0.3907 · sensitivity เมื่อขยับเกณฑ์ Spearman มัธยฐาน 0.9834 แย่สุด 0.9470 · permutation จุดเมฆมากสุดยังเป็นที่เดิม p = 0.0002 แต่ rho(อึมครึม, SQM) = 0.073 (p 0.509) — ลำดับที่ robust ไม่ได้แปลว่าอธิบายสิ่งที่ทะเบียนบันทึก
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">28 พฤศจิกายน 2569</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="https://colab.research.google.com/github/thammarat-ai/geo-notes/blob/main/notebooks/day28_feeling.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" class="img-fluid figure-img"></a></p>
+<figcaption>Open In Colab</figcaption>
+</figure>
+</div>
+<p>โจทย์ทางการวันนี้คือ <strong>“The most abstract of the senses series. How would you map a feeling?”</strong> (หัวข้อ <em>Senses: Feeling</em> — ดึงข้อความมาจากหน้า 30daymapchallenge.com อ่านสด 28 พ.ย. เก็บสำเนาไว้ที่ <code>scratch/chal28.html</code>)</p>
+<p>Day 11 ผมวัดเสียง · Day 19 วัดกลิ่น · Day 23 วัดรส ทั้งสามวันมีบทเรียนเดียวกันคือ <strong>OSM บันทึกเฉพาะสิ่งที่คนเลือกกรอกช่องที่มีอยู่</strong> วันนี้ผมวัดสิ่งที่ไม่มีช่องให้กรอก: ความรู้สึก</p>
+<p>คำถามที่ถามได้จริงจึงไม่ใช่ “รู้สึกอย่างไร” แต่เป็น</p>
+<blockquote class="blockquote">
+<p>มี <em>ร่องรอย</em> ของคำความรู้สึกหลงอยู่ในแผนที่ไทยแค่ไหน ร่องรอยนั้นอยู่ในรูปแบบอะไร (ชื่อเฉพาะ หรือคำบรรยาย) และร่องรอยนั้นอยู่ไกลจากที่ที่คนไปดูดาวแค่ไหน</p>
+</blockquote>
+<section id="สแกนทงประเทศ-แลวเทยบกบคำ-control" class="level2">
+<h2 class="anchored" data-anchor-id="สแกนทงประเทศ-แลวเทยบกบคำ-control">๐. สแกนทั้งประเทศ แล้วเทียบกับคำ control</h2>
+<p>สแกน way 5,303,991 + node 44,124,360 จาก Geofabrik extract ก้อนเดียวกับ Day 21–27 (md5 <code>db3958a0…</code>, snapshot 21 พ.ย. 2569) ค้น 31 คำความรู้สึกในแท็ก 14 คีย์ (<code>name</code>, <code>name:th</code>, <code>name:en</code>, <code>alt_name</code>, <code>official_name</code>, <code>short_name</code>, <code>description</code>, <code>comment</code>, <code>note</code>, <code>tourism</code>, <code>leisure</code>, <code>amenity</code>, <code>landuse</code>, <code>place</code>, <code>historic</code>) และ 7 คำกลาง ๆ (<code>วัด</code>, <code>โรงเรียน</code>, <code>สถานี</code>, <code>ตลาด</code>, <code>สำนักงาน</code>, <code>สะพาน</code>, <code>ที่จอดรถ</code>) เป็น control ที่ผ่าน <em>ไปป์ไลน์เดียวกันทุกขั้น</em></p>
+<p>ผลดิบ: <strong>11,529 match (feeling)</strong> · 34,898 match (control)</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>ช่องที่คนใช้เขียน (ทั้งประเทศ)</th>
+<th>จำนวนวัตถุ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>name</code></td>
+<td>way 241,478 + node 131,569 = <strong>373,047</strong></td>
+</tr>
+<tr class="even">
+<td><code>note</code></td>
+<td>12,210</td>
+</tr>
+<tr class="odd">
+<td><code>description</code></td>
+<td>way 2,318 + node 2,904 = 5,222</td>
+</tr>
+<tr class="even">
+<td><code>comment</code></td>
+<td><strong>52</strong></td>
+</tr>
+</tbody>
+</table>
+<p>บรรทัดสุดท้ายคือคำตอบครึ่งหนึ่งของโพสต์นี้: <strong>ช่องที่คนจะ “พูดเกี่ยวกับที่นั้น” แทบไม่มีใครใช้ใน OSM ไทย</strong> (52 วัตถุทั้งประเทศ) ดังนั้นถ้าจะหาความรู้สึกในแผนที่ ต้องหาใน <em>ชื่อ</em> เป็นหลัก</p>
+</section>
+<section id="จาก-11529-6435-กบดกของภาษาทไมมชองคำ" class="level2">
+<h2 class="anchored" data-anchor-id="จาก-11529-6435-กบดกของภาษาทไมมชองคำ">๑. จาก 11,529 → 6,435: กับดักของภาษาที่ไม่มีช่องคำ</h2>
+<p>ภาษาไทยเขียนติดกันเป็นพืด การค้นหาแบบ substring จึงเจอสิ่งที่ <em>ไม่ใช่</em> คำนั้นเสมอ กฎรูปแบบ (regex) ที่ผมประกาศไว้ล่วงหน้าและตัดออกจริง:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>กับดัก</th>
+<th>ตัวอย่างที่เจอจริง</th>
+<th>คำที่ควรเป็น</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>สุขภาพ</code> / <code>สาธารณสุข</code></td>
+<td>โรงพยาบาลส่งเสริม<strong>สุขภาพ</strong>ตำบล (7 ใน 20 ชื่อที่สุ่มได้สำหรับคำ สุข)</td>
+<td>สุข</td>
+</tr>
+<tr class="even">
+<td><code>ข้าวสวย</code></td>
+<td>ตลาด<strong>ข้าวสวย</strong>ชัยภูมิ (ข้าวสุก ไม่ใช่ ความสวย)</td>
+<td>สวย</td>
+</tr>
+<tr class="odd">
+<td><code>ปลาสวยงาม</code></td>
+<td>ศูนย์<strong>ปลาสวยงาม</strong>และพรรณไม้น้ำ</td>
+<td>สวย / งาม</td>
+</tr>
+<tr class="even">
+<td><code>ตู้เย็น</code> / <code>ห้องเย็น</code> / <code>ชาเย็น</code> / <code>ช่วงเย็น</code></td>
+<td>บริษัท <strong>ห้องเย็น</strong>บางหญ้า; ร้าน<strong>ชาเย็น</strong>ใต้ต้นไทร</td>
+<td>เย็น</td>
+</tr>
+<tr class="odd">
+<td><code>บานเย็น</code></td>
+<td>ถนน<strong>บานเย็น</strong> (ชื่อดอกไม้)</td>
+<td>เย็น</td>
+</tr>
+<tr class="even">
+<td><code>สุขุมวิท</code></td>
+<td>ถนน<strong>สุขุมวิท</strong> (1,665 way เดี่ยว ๆ)</td>
+<td>สุข</td>
+</tr>
+<tr class="odd">
+<td><code>งามวงศ์วาน</code> / <code>ยางงาม</code> / <code>แจงงาม</code> / <code>กองงาม</code></td>
+<td>ชื่อเฉพาะที่รากศัพท์จมไปนานแล้ว</td>
+<td>งาม</td>
+</tr>
+<tr class="even">
+<td><code>รักษาความสงบเรียบร้อย</code></td>
+<td>หน่วย<strong>เรือรักษาความสงบ</strong>เรียบร้อยตามลำแม่น้ำโขง</td>
+<td>สงบ</td>
+</tr>
+<tr class="odd">
+<td><code>สำนักสง[ฆ์]</code> ที่ตก ฆ์</td>
+<td>“สำนัก<strong>สง</strong>บ้านโคกภู” → ไปชนคำว่า <strong>สงบ</strong></td>
+<td>สงบ</td>
+</tr>
+<tr class="even">
+<td><code>เสวย</code></td>
+<td>ร้าน<strong>เสวย</strong>โภชนา (ตัวอักษร ส-ว-ย ซ้อนอยู่ใน เสวย)</td>
+<td>สวย</td>
+</tr>
+</tbody>
+</table>
+<p>ชื่อเดียวที่ซ้ำมากที่สุด 3 อันดับคือ <code>ถนนสุขุมวิท</code> <strong>1,665</strong> way, <code>โรงพยาบาลส่งเสริมสุขภาพตำบล</code> <strong>250</strong> way และ <code>ถนนสุขสวัสดิ์</code> <strong>140</strong> way (ทั้งสามเป็นคำ <code>สุข</code> ทั้งหมด — 3 ชื่อนี้กิน match ดิบของคำ <code>สุข</code> ไป 23.4%) ตัดไปแล้วเหลือ <strong>6,435</strong> (หาย 5,094 = 44%) และนี่คือเหตุผลที่ผมไม่รายงานตัวเลขดิบเลย</p>
+</section>
+<section id="สมตรวจ-160-ชอ-แลววด-อตราของผด-เปนตวเลข" class="level2">
+<h2 class="anchored" data-anchor-id="สมตรวจ-160-ชอ-แลววด-อตราของผด-เปนตวเลข">๒. สุ่มตรวจ 160 ชื่อ แล้ววัด “อัตราของผิด” เป็นตัวเลข</h2>
+<p>กฎรูปแบบช่วยไม่ได้หมด และ <strong>อ่านเองทุกรายการก็ทำไม่ได้จริง</strong> — เฉพาะคำเดียว (<code>สุข</code>) ต้องอ่านถึง <strong>2,839 ชื่อจาก 4,593 ชื่อที่ไม่ซ้ำ</strong> กว่าจะครอบคลุม 80% ของ match ของคำนั้น (คำอื่น: งาม 814/1,109 · เย็น 384/503 · สวย 169/217 · สบาย 144/185 · ร่มเย็น 73/97) ผมจึงทำแบบเดียวกับที่นักวัดทำเมื่อตรวจทั้งหมดไม่ไหว: <strong>สุ่มตัวอย่างแล้ววัดอัตรา</strong></p>
+<ul>
+<li>สุ่ม 20 ชื่อต่อคำ สำหรับ 8 คำที่มี match มากที่สุด = <strong>160 ชื่อ</strong> (seed 28 ทำซ้ำได้)</li>
+<li>กติกาตัดสินที่ประกาศไว้: นับเมื่อคำทำหน้าที่ <em>บรรยายบรรยากาศ/ความงามของที่</em> (รวมถึงในชื่อเฉพาะ); ไม่นับเมื่อ (ก) เป็นส่วนหนึ่งของคำอื่น (ข) เป็นชื่อคน/หน่วยงานที่แยกศัพท์ไม่ได้ (ค) เป็นการตลาดที่พูดถึงรูปลักษณ์ของคนหรือสินค้า ไม่ใช่บรรยากาศของสถานที่</li>
+<li>ผล: <strong>47/160 ไม่ใช่ความรู้สึก = 0.294 (95% CI 0.227–0.368)</strong></li>
+</ul>
+<p>ต่อคำ (เรียงจากแย่ไปดี): <strong>สวย 0.60 · สุข 0.55 · สงบ 0.45 · เย็น 0.40 · งาม 0.35 · อบอุ่น 0.29 (อัตรา pooled) · สบาย 0.00 · ร่มเย็น 0.00 · ร่มรื่น 0.00</strong></p>
+<p>แล้วแก้จำนวนทั้งหมดย้อนกลับด้วยอัตรานี้ → <strong>~3,374 รายการ</strong> ที่เป็นการใช้คำบรรยายจริง (ตารางเต็มใน <code>day28_words.csv</code> · รายการที่ตัดสินทีละชื่อใน <code>data/day28_sample_review.csv</code> พร้อม regex ที่ใช้ — ใครเห็นต่างแก้แล้วรันซ้ำได้)</p>
+<p><strong>และทุกรายการในช่องคำบรรยาย (68 แถว / 57 ชื่อไม่ซ้ำ) ผมอ่านเองทั้งหมด</strong> เพราะน้อยพอจะอ่านหมด เหลือ <strong>33 แถว</strong> ที่เป็นความรู้สึกจริง อีก 32 แถวเป็นการตลาด เช่น “คลินิกเสริมความงามยุคใหม่ … <strong>สวย</strong>ให้สุด ในแบบที่เป็นคุณ” หรือ “รถมือสอง<strong>สวย</strong>ๆคุณภาพแน่น”</p>
+</section>
+<section id="คำรสกอยใน-ชอ-เกอบทงหมด" class="level2">
+<h2 class="anchored" data-anchor-id="คำรสกอยใน-ชอ-เกอบทงหมด">๓. คำรู้สึกอยู่ใน <em>ชื่อ</em> เกือบทั้งหมด</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>ประเภท</th>
+<th>จำนวนหลังกฎ</th>
+<th>จำนวนหลังแก้ด้วยอัตราสุ่มตรวจ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ชื่อถนน/ซอย (<code>street</code>)</td>
+<td>2,866</td>
+<td><strong>1,524.0</strong></td>
+</tr>
+<tr class="even">
+<td>ชื่อสถานที่/ร้านค้า (<code>named-place</code>)</td>
+<td>3,501</td>
+<td><strong>1,816.9</strong></td>
+</tr>
+<tr class="odd">
+<td>คำบรรยาย (<code>description</code>/<code>comment</code>/<code>note</code>)</td>
+<td>68</td>
+<td><strong>33.0</strong></td>
+</tr>
+</tbody>
+</table>
+<p>ตัวอย่างที่รอดการตรวจและยัง “รู้สึก” อยู่: <code>ซอยสงบสุข</code> · <code>ถนนรักสงบ</code> · <code>บ้านแสนสบาย</code> · <code>หมู่บ้านอยู่สบาย</code> · <code>ถ้ำสุขใจ</code> · <code>บ้านเจริญสุข</code> · <code>ชุมชนเปี่ยมสุข</code> · <code>บ้านร่มเย็น</code> · <code>ร่มรื่นวิลล์</code> · <code>วิวสวย น้ำใส</code> · <code>หาดคึกคัก</code> · และในช่องคำบรรยาย: “มีลักษณะเป็นกำแพงน้ำตก มี<strong>บรรยากาศร่มรื่น</strong> ใช้นัดพบ ถ่ายภาพ” (viewpoint) · “<strong>สะดวก สะอาด สงบ</strong> และปลอดภัย” (หอพัก) · “จุดชมวิวที่มี<strong>ความสวยงาม</strong>” (ตลาดมหาชัย)</p>
+<p>แต่ต้องพูดให้ครบ: <code>หาดคึกคัก</code> เป็น <em>ชื่อหาด</em> ที่ตะรุเตา ไม่ได้แปลว่าคนตั้งชื่อรู้สึกคึกคัก <strong>ข้อมูลนี้บอกได้ว่าคำความรู้สึกถูกใช้เป็นชื่อได้ แต่บอกไม่ได้ว่ามีคนรู้สึกจริงหรือไม่</strong> และนั่นคือเพดานของวิธีนี้ ไม่ใช่ข้อบกพร่องของการวัด</p>
+<p><strong>คำ 12 คำที่ไม่ปรากฏเลยใน OSM ไทยทั้งประเทศ</strong>: โรแมนติก · โรแมนติค · ผจญภัย · น่ากลัว · วังเวง · เวิ้งว้าง · โดดเดี่ยว · เศร้า · หวาดเสียว · สุนทรีย · อ้างว้าง · เยือกเย็น (คำที่พบน้อยสุดคือ เงียบ 1 · ลึกลับ 1 · บริสุทธิ์ 1 · ตื่นเต้น 1)</p>
+<p>เมื่อเทียบกับ control ต่อ 1,000 วัตถุที่มีชื่อ: <strong>feeling 9.0441 · control 93.5485 = 1 : 10.34</strong> การกระจายตามภาค (หลังกรอง): กลาง 1,431 · ออก 941 · อีสาน 1,351 · เหนือ 737 · ตก 258 · ใต้ 258</p>
+</section>
+<section id="ความรสกอยไกลจากทดดาวแคไหน" class="level2">
+<h2 class="anchored" data-anchor-id="ความรสกอยไกลจากทดดาวแคไหน">๔. ความรู้สึกอยู่ไกลจากที่ดูดาวแค่ไหน</h2>
+<p>วัดระยะจากจุดทะเบียน 83 แห่งไปยังวัตถุ <em>ที่ใกล้ที่สุด</em> ของแต่ละกลุ่ม (KD-tree ในระบบพิกัดของซีรีส์)</p>
+<p>• วัตถุ feeling: มัธยฐาน <strong>7.746 กม.</strong> · วัตถุ control: <strong>2.342 กม.</strong> · ต่างเฉลี่ย <strong>+6,180 ม.</strong> • <strong>59 จาก 83 จุด</strong> อยู่ไกลวัตถุ feeling เกิน 5 กม. เทียบกับ control ที่มี 23 จุด • ทดสอบแบบ sign-flip permutation 5,000 ครั้ง → <strong>p = 0.0642</strong> ซึ่ง <em>ไม่ผ่าน</em> 0.05 ผมจึงพูดได้แค่ว่า “มีแนวโน้มว่าคำความรู้สึกอยู่ไกลจุดดูดาว” ไม่ใช่ “อยู่ไกลกว่าอย่างมีนัยสำคัญ” • ส่วนสหสัมพันธ์กับค่าความมืดที่ทะเบียนบันทึก: rho(ระยะไปวัตถุ feeling, SQM) = <strong>0.2615</strong> (p 0.0169) — จุดที่ไกล “คำสวย/คำสงบ” มีแนวโน้มบันทึกว่ามืดกว่า แต่ Day 17 เตือนไว้แล้วเรื่องให้สหสัมพันธ์ปลอมเป็น causation: ทั้งสองอย่างน่าจะเกิดจาก <em>ความห่างจากเมือง</em> เหมือนกัน (เมืองมีทั้งชื่อสวยและไฟสว่าง)</p>
+</section>
+<section id="panel-เสรม-ถาจะแปลความรสกจากขอมลกายภาพ-ตองทำอยางไรถงจะซอสตย" class="level2">
+<h2 class="anchored" data-anchor-id="panel-เสรม-ถาจะแปลความรสกจากขอมลกายภาพ-ตองทำอยางไรถงจะซอสตย">๕. panel เสริม: ถ้าจะแปลความรู้สึกจากข้อมูลกายภาพ ต้องทำอย่างไรถึงจะซื่อสัตย์</h2>
+<p>เพราะ “คำในชื่อ” ไม่ใช่ความรู้สึกของใคร ผมจึงทดสอบอีกทางหนึ่งด้วยข้อมูลกายภาพ: ERA5 ผ่าน Open-Meteo (API เปิด ไม่ต้องมี key) 83 จุด × 365 คืน = <strong>30,288 คืน-จุด</strong> หน้าต่างกลางคืน 20:00–04:01 · ช่วง 16 พ.ย. 2568–16 พ.ย. 2569</p>
+<p><strong>ประกาศเกณฑ์ก่อนเห็นผล</strong> (ค่าในวงเล็บคือหนึ่งขั้นที่ใช้ทดสอบ)</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>คลาส</th>
+<th>เกณฑ์</th>
+<th>สัดส่วนคืน (มัธยฐานข้าม 83 จุด)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>อึมครึม</td>
+<td>เมฆเฉลี่ย ≥ 80% (±5)</td>
+<td><strong>0.3907</strong></td>
+</tr>
+<tr class="even">
+<td>อึดอัด</td>
+<td>ความชื้น ≥ 85% และลม &lt; 8 กม./ชม. (±5)</td>
+<td><strong>0.3634</strong></td>
+</tr>
+<tr class="odd">
+<td>โล่ง</td>
+<td>เมฆ ≤ 20% และความชื้น &lt; 70% (±5)</td>
+<td><strong>0.0874</strong></td>
+</tr>
+<tr class="even">
+<td>เย็นสบาย</td>
+<td>อุณหภูมิ &lt; 20°C และความชื้น &lt; 80% (±2)</td>
+<td><strong>0.0792</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>ทดสอบ 3 อย่าง</strong></p>
+<ol type="1">
+<li><strong>sensitivity — เกณฑ์นี้เปราะไหม:</strong> ขยับเกณฑ์หนึ่งขั้นแล้ววัด Spearman ของลำดับ 83 จุด ได้ <strong>มัธยฐาน 0.9834 · แย่สุด 0.9470</strong> → ลำดับแทบไม่ขยับ ข้อสรุปไม่ได้อาศัยค่ากลม ๆ</li>
+<li><strong>permutation — ลำดับนี้เกิดจากการสุ่มไหม:</strong> สลับข้อมูลอากาศระหว่างจุด 5,000 ครั้ง จุดที่ “อึมครึมที่สุด” ยังเป็น <em>ปลายแหลมแคมป์</em> (เมฆเฉลี่ย 76.94%) ด้วย <strong>p = 0.0002</strong></li>
+<li><strong>เทียบกับสิ่งที่ทะเบียนบันทึก:</strong> rho(อึมครึม, SQM) = <strong>0.073</strong> (p 0.509) · rho(โล่ง, SQM) = 0.159 (p 0.151) · rho(อึมครึม, พื้นที่น้ำ Day 26) = −0.051 (p 0.646)</li>
+</ol>
+<p>ข้อ 3 คือบทเรียนของ panel นี้: <strong>ลำดับที่ robust และไม่ใช่ของสุ่ม ไม่ได้แปลว่ามันอธิบายสิ่งที่ เราสนใจ</strong> — เมฆ 39% ของคืนกับ SQM ที่คนกรอกไว้ ไม่เกี่ยวกับกันเลยในข้อมูลชุดนี้ (และ SQM เองก็เป็นตัวเลขที่คนกรอก ไม่ใช่การวัดหน้างาน — Day 17/18 เคยชี้ไว้แล้ว)</p>
+</section>
+<section id="สรปคำตอบของโจทย" class="level2">
+<h2 class="anchored" data-anchor-id="สรปคำตอบของโจทย">๖. สรุปคำตอบของโจทย์</h2>
+<p>“how would you map a feeling?” — จากหลักฐาน 3 ชุดนี้ คำตอบคือ</p>
+<ol type="1">
+<li><strong>แผนที่ไทยบันทึกความรู้สึกไว้เป็น <em>ชื่อ</em> ไม่ใช่เป็น <em>คำพูด</em></strong> — 1,524.0 + 1,816.9 รายการ อยู่ในชื่อถนน/ชื่อสถานที่ เทียบกับ 33.0 รายการที่เป็นคำบรรยายจริง เพราะช่องที่ให้อธิบาย (<code>comment</code>) มีทั้งประเทศ 52 วัตถุ</li>
+<li><strong>ร่องรอยนั้นจางกว่าที่ตัวเลขดิบแสดงมาก</strong> — 11,529 → ~3,374 (เหลือ 29%) จากการตัดกับดัก substring และการสุ่มตรวจที่พบของผิด 29.4% และ 12 คำ (โรแมนติก ผจญภัย น่ากลัว วังเวง เศร้า …) ไม่ปรากฏเลยแม้แต่ครั้งเดียว</li>
+<li><strong>ต่อให้เราสร้าง “ความรู้สึก” จากข้อมูลกายภาพอย่างระมัดระวังที่สุด</strong> (ประกาศเกณฑ์ก่อน, sensitivity 0.98, permutation p = 0.0002) มันก็ยัง <strong>ไม่สัมพันธ์</strong> กับสิ่งที่ทะเบียน บันทึกไว้เรื่องความมืด (rho 0.073, p 0.509)</li>
+</ol>
+<p>ความรู้สึกจึงเป็นประสาทสัมผัสที่ <em>แผนที่บันทึกได้น้อยที่สุด</em> ในซีรีส์นี้ — ไม่ใช่เพราะคนไม่รู้สึก แต่เพราะโครงสร้างของข้อมูล (ชื่อ vs คำบรรยาย) เปิดช่องให้ความรู้สึกไหลลงแผนที่น้อยมาก</p>
+</section>
+<section id="วาดวยคำศพท" class="level2">
+<h2 class="anchored" data-anchor-id="วาดวยคำศพท">ว่าด้วยคำศัพท์</h2>
+<ul>
+<li><strong>match ดิบ</strong> — วัตถุที่ข้อความในแท็กมีคำค้นหาปรากฏเป็น substring (ยังไม่ได้ตรวจ)</li>
+<li><strong>กฎรูปแบบ (regex trap)</strong> — แบบแผนที่ใช้ตัดกรณี “คำซ้อน” เช่น <code>สุขภาพ</code> ไม่ใช่ <code>สุข</code></li>
+<li><strong>false positive rate</strong> — สัดส่วนของ <em>สุ่ม</em> ที่ตัดสินแล้วว่าไม่ใช่ความรู้สึก ใช้แก้จำนวนทั้งหมดย้อนกลับ</li>
+<li><strong>Wilson-free binomial CI (Jeffreys)</strong> — ช่วงความเชื่อมั่น 95% ของสัดส่วน คำนวณจาก Beta(k+½, n−k+½) เหมาะกับ n เล็กอย่าง 20 ชื่อ/คำ</li>
+<li><strong>sign-flip permutation</strong> — การทดสอบคู่: สลับเครื่องหมายของผลต่าง (feeling − control) แบบสุ่ม 5,000 ครั้ง เพื่อดูว่าค่าเฉลี่ยที่เห็นเกิดจากการสุ่มได้บ่อยแค่ไหน</li>
+<li><strong>sensitivity ต่อเกณฑ์</strong> — ขยับ cutoff หนึ่งขั้นแล้ววัดว่าลำดับจุดเปลี่ยนไหม ด้วย Spearman</li>
+</ul>
+</section>
+<section id="ขอจำกด" class="level2">
+<h2 class="anchored" data-anchor-id="ขอจำกด">ข้อจำกัด</h2>
+<ul>
+<li><strong>สิ่งที่นับคือคำที่คน map เขียน ไม่ใช่ความรู้สึกของใคร</strong> โพสต์นี้ไม่ได้อ้างว่าวัดอารมณ์ใคร วัดได้แค่ร่องรอยที่หลงอยู่ในข้อมูล</li>
+<li><strong>ภาษาไทยไม่มีช่องคำ</strong> การ match เป็น substring จึงมีกับดัก และกฎที่เข้มขึ้นก็ลด recall (ตรวจได้ทีละรายการใน <code>data/day28_sample_review.csv</code>)</li>
+<li><strong>คำตัดสินใน 160 ชื่อเป็นของผมคนเดียว</strong> กติกาเขียนไว้ก่อนแต่การตีความยังเป็น judgment ตัวเลขที่ไวต่อ judgment ที่สุดคือ per-word FP (0.00–0.60) — ถ้าคนอื่นตัดสินต่าง จำนวนรวม จะขยับไม่มาก (อัตรา pooled 0.294) แต่ต่อคำจะต่างได้ชัดเจน</li>
+<li><strong>คำที่เหลือนอก 8 คำที่สุ่ม ใช้อัตรา pooled</strong> ไม่ใช่ของตัวเอง (รายงานใน <code>sampled_words</code> = 8)</li>
+<li><strong>ชื่อเฉพาะที่รากศัพท์จม</strong> (หาดคึกคัก, งามดูพลี) นับเป็น false positive ตามกติกา แต่บางคนอาจเถียงว่า “ชื่อก็มีอารมณ์ของมัน” — ผมเลือกนิยามแคบและบอกไว้ชัด</li>
+<li><strong>ระยะทางใช้วัตถุใกล้สุด ไม่ได้นับจำนวนต่อพื้นที่</strong> จุดที่อยู่ชายขอบประเทศจึงมีค่าสูงโดยธรรมชาติ</li>
+<li><strong>ERA5 เป็น reanalysis ไม่ใช่การวัดหน้างาน</strong> และ 1 ปีเป็นช่วงเดียว ไม่ได้นับความแปรปรวนข้ามปี</li>
+<li>snapshot OSM เดียวกับ Day 21–27 (21 พ.ย. 2569)</li>
+</ul>
+</section>
+<section id="ไฟลประกอบ" class="level2">
+<h2 class="anchored" data-anchor-id="ไฟลประกอบ">ไฟล์ประกอบ</h2>
+<ul>
+<li><a href="day28_feeling.png">day28_feeling.png</a> — แผนที่ทั้งประเทศ: จุดที่ OSM เขียนคำความรู้สึก (เทา = control, แดง = คำบรรยาย, ดาว = จุดดูฟ้ามืด) + ตาราง 17 บรรทัด</li>
+<li><a href="day28_words.png">day28_words.png</a> — ดิบ → กรอง → แก้ด้วยอัตราสุ่มตรวจ ต่อคำ (log) และสัดส่วน street / named-place / description</li>
+<li><a href="day28_sensitivity.png">day28_sensitivity.png</a> — สัดส่วน 4 คลาส, heatmap sensitivity, 20 จุดที่อึมครึมที่สุด + permutation, และอากาศเทียบ SQM</li>
+<li><a href="day28_regions.png">day28_regions.png</a> — การกระจายตามภูมิภาค</li>
+<li><a href="day28_words.csv">day28_words.csv</a> · <a href="day28_control.csv">day28_control.csv</a> — ต่อคำ: ดิบ / หลังกฎ / แก้แล้ว / แยกประเภท / FP rate</li>
+<li><a href="day28_hits.csv">day28_hits.csv</a> — ทุกรายการที่ match (คำ, คีย์ที่เจอ, ประเภท, พิกัด, น้ำหนัก)</li>
+<li><a href="day28_sites.csv">day28_sites.csv</a> — ต่อจุด: ระยะไปวัตถุ feeling/control, จำนวนคืนและ 4 คลาสอากาศ</li>
+<li><a href="day28_sensitivity.csv">day28_sensitivity.csv</a> — ผล sensitivity ทีละขั้น×ละคลาส (Spearman)</li>
+<li><a href="day28_nights.csv">day28_nights.csv</a> — สัดส่วน 4 คลาสต่อจุด (83 แถว)</li>
+<li><a href="day28_stats.json">day28_stats.json</a> — ต้นทางของตัวเลขทุกตัวในโพสต์นี้</li>
+<li><a href="../../data/day28_sample_review.csv">day28_sample_review.csv</a> — ชื่อ 217 รายการที่สุ่ม+ตรวจเอง พร้อมคำตัดสินและ regex ที่ใช้ (ไฟล์ใน repo แก้แล้วรันซ้ำได้)</li>
+<li><a href="day28_sample_to_review.csv">day28_sample_to_review.csv</a> — ตัวอย่าง 217 ชื่อ <em>ก่อน</em> ใส่คำตัดสิน (สุ่มด้วย seed 28 ทำซ้ำได้) พร้อมคอลัมน์ <code>how</code> บอกว่ามาจาก 20 ชื่อ/คำ หรือจากช่องคำบรรยาย</li>
+<li><a href="../../notebooks/day28_feeling.html">โน้ตบุ๊กฉบับรันได้</a> — สร้างจาก <code>tools/day28_feeling.py</code> ไฟล์เดียว (<code>notebooks/day28_feeling.ipynb</code>) รันบน Colab จบใน 104 วินาที (วัดจริงค่าอยู่ใน <code>runtime</code> ของ stats) เพราะ export ผลสแกนไว้เป็น <code>data/day28_hits.json.gz</code> (1.69 MB) + <code>data/day28_nights.csv.gz</code> (0.43 MB) แล้ว</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/thammarat-ai\.github\.io\/geo-notes");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 · สร้างด้วย <a href="https://quarto.org">Quarto</a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

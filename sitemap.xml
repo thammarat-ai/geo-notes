@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/tools/nb_intro_day28_feeling.html</loc>
+    <lastmod>2026-11-28T14:10:51.883Z</lastmod>
+  </url>
+  <url>
     <loc>https://thammarat-ai.github.io/geo-notes/posts/day27-new-tool/index.html</loc>
     <lastmod>2026-11-27T16:48:20.741Z</lastmod>
   </url>
@@ -57,120 +61,124 @@
     <lastmod>2026-11-08T03:09:53.655Z</lastmod>
   </url>
   <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day26_water.html</loc>
-    <lastmod>2026-11-27T14:54:32.422Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day24_network.html</loc>
-    <lastmod>2026-11-24T15:20:05.846Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day22_projections.html</loc>
-    <lastmod>2026-11-22T15:25:28.239Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day20_bestagon.html</loc>
-    <lastmod>2026-11-20T16:22:42.360Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day18_null.html</loc>
-    <lastmod>2026-11-19T16:48:58.450Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day16_collaborative.html</loc>
-    <lastmod>2026-11-17T01:45:03.840Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day14_borgesian.html</loc>
-    <lastmod>2026-11-14T13:18:35.282Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day12_power.html</loc>
-    <lastmod>2026-11-12T03:11:41.381Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day10_prompting.html</loc>
-    <lastmod>2026-11-09T23:43:45.953Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day08_utopia.html</loc>
-    <lastmod>2026-11-08T03:36:09.813Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day06_vintage.html</loc>
-    <lastmod>2026-11-07T16:37:18.280Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day04_clusters.html</loc>
-    <lastmod>2026-11-06T13:34:55.194Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day02_lines.html</loc>
-    <lastmod>2026-11-06T13:34:55.180Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/index.html</loc>
-    <lastmod>2026-11-06T13:34:55.171Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/about.html</loc>
-    <lastmod>2026-11-06T13:34:55.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day01_points_colab.html</loc>
-    <lastmod>2026-11-06T13:34:55.174Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day03_polygons.html</loc>
-    <lastmod>2026-11-06T13:34:55.191Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day05_sight.html</loc>
-    <lastmod>2026-11-08T03:12:47.388Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day07_10min.html</loc>
-    <lastmod>2026-11-07T16:55:01.836Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day09_urban_rural.html</loc>
-    <lastmod>2026-11-09T13:49:54.912Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day11_sound.html</loc>
-    <lastmod>2026-11-11T14:48:40.503Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day13_interactions.html</loc>
-    <lastmod>2026-11-12T03:41:32.921Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day15_inside_out.html</loc>
-    <lastmod>2026-11-14T15:14:58.258Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day17_leonids.html</loc>
-    <lastmod>2026-11-17T14:53:56.479Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day19_smell.html</loc>
-    <lastmod>2026-11-20T15:33:02.799Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day21_osm.html</loc>
-    <lastmod>2026-11-21T14:37:59.684Z</lastmod>
-  </url>
-  <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day23_lanna.html</loc>
-    <lastmod>2026-11-23T15:53:21.884Z</lastmod>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day27_duckdb.html</loc>
+    <lastmod>2026-11-27T16:50:37.127Z</lastmod>
   </url>
   <url>
     <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day25_fingerprint.html</loc>
     <lastmod>2026-11-27T01:45:37.022Z</lastmod>
   </url>
   <url>
-    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day27_duckdb.html</loc>
-    <lastmod>2026-11-27T16:50:37.127Z</lastmod>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day23_lanna.html</loc>
+    <lastmod>2026-11-23T15:53:21.884Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day21_osm.html</loc>
+    <lastmod>2026-11-21T14:37:59.684Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day19_smell.html</loc>
+    <lastmod>2026-11-20T15:33:02.799Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day17_leonids.html</loc>
+    <lastmod>2026-11-17T14:53:56.479Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day15_inside_out.html</loc>
+    <lastmod>2026-11-14T15:14:58.258Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day13_interactions.html</loc>
+    <lastmod>2026-11-12T03:41:32.921Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day11_sound.html</loc>
+    <lastmod>2026-11-11T14:48:40.503Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day09_urban_rural.html</loc>
+    <lastmod>2026-11-09T13:49:54.912Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day07_10min.html</loc>
+    <lastmod>2026-11-07T16:55:01.836Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day05_sight.html</loc>
+    <lastmod>2026-11-08T03:12:47.388Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day03_polygons.html</loc>
+    <lastmod>2026-11-06T13:34:55.191Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day01_points_colab.html</loc>
+    <lastmod>2026-11-06T13:34:55.174Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/about.html</loc>
+    <lastmod>2026-11-06T13:34:55.170Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/index.html</loc>
+    <lastmod>2026-11-06T13:34:55.171Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day02_lines.html</loc>
+    <lastmod>2026-11-06T13:34:55.180Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day04_clusters.html</loc>
+    <lastmod>2026-11-06T13:34:55.194Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day06_vintage.html</loc>
+    <lastmod>2026-11-07T16:37:18.280Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day08_utopia.html</loc>
+    <lastmod>2026-11-08T03:36:09.813Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day10_prompting.html</loc>
+    <lastmod>2026-11-09T23:43:45.953Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day12_power.html</loc>
+    <lastmod>2026-11-12T03:11:41.381Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day14_borgesian.html</loc>
+    <lastmod>2026-11-14T13:18:35.282Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day16_collaborative.html</loc>
+    <lastmod>2026-11-17T01:45:03.840Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day18_null.html</loc>
+    <lastmod>2026-11-19T16:48:58.450Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day20_bestagon.html</loc>
+    <lastmod>2026-11-20T16:22:42.360Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day22_projections.html</loc>
+    <lastmod>2026-11-22T15:25:28.239Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day24_network.html</loc>
+    <lastmod>2026-11-24T15:20:05.846Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day26_water.html</loc>
+    <lastmod>2026-11-27T14:54:32.422Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/notebooks/day28_feeling.html</loc>
+    <lastmod>2026-11-28T14:26:52.287Z</lastmod>
   </url>
   <url>
     <loc>https://thammarat-ai.github.io/geo-notes/posts/day02-lines/index.html</loc>
@@ -223,5 +231,9 @@
   <url>
     <loc>https://thammarat-ai.github.io/geo-notes/posts/day26-water/index.html</loc>
     <lastmod>2026-11-27T15:00:08.892Z</lastmod>
+  </url>
+  <url>
+    <loc>https://thammarat-ai.github.io/geo-notes/posts/day28-senses-feeling/index.html</loc>
+    <lastmod>2026-11-28T14:21:21.017Z</lastmod>
   </url>
 </urlset>
